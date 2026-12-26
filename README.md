@@ -11,7 +11,7 @@
 
 مكسر صوت مجاني للي ما عنده جهاز GoXLR، وفيه مكسرين تختار منهم وتبدّل متى ما تبي:
 
-- **Mixer GoXLR**: سبع فيدرات كبيرة، تأثيرات للصوت، ساوند بورد، وتختار مين يسمع كل برنامج.
+- **Mixer GoXLR**: سبع فيدرات كبيرة ترفع أي برنامج لين 200%، عزل لضجيج المايك، تأثيرات للصوت، ساوند بورد، وتختار مين يسمع كل برنامج.
 - **Mixer SteelSeries GG**: ست قنوات، إيكولايزر لكل قناة، عزل ضجيج المايك بالذكاء، ووضع للبث.
 
 ## طريقة التثبيت
@@ -31,7 +31,7 @@
 
 A free audio mixer for people without a GoXLR. It has two mixers, and you can change between them any time:
 
-- **Mixer GoXLR**: seven big faders, voice effects, a soundboard, and you choose who hears each program.
+- **Mixer GoXLR**: seven big faders that take any program up to 200%, noise isolation for the mic, voice effects, a soundboard, and you choose who hears each program.
 - **Mixer SteelSeries GG**: six channels, an equalizer for each, AI noise removal for the mic, and a streamer mode.
 
 ## How to install
